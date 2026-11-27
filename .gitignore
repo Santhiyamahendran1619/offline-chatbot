@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.idea/
+.gradle/
+**/.gradle/
+build/
+**/build/
+chroma_db/
